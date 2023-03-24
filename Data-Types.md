@@ -11,12 +11,25 @@
 | float | A real number <br> <sup><sub>single precision</sub></sup> | 4 bytes | 0.0 | ~1.4e<sup>-45</sup> | ~3.4e<sup>38</sup> | `float myFloat = 6546.2f;`
 | double | A real number <br> <sup><sub>double precision</sub></sup> | 8 bytes | 0.0 | ~4.9e<sup>-324</sup> | ~1.8e<sup>308<sup> | `double myDouble = 6546.2;`
 
+[Example](https://github.com/PabloPenia/java-playground/blob/main/datatypes/src/main/DataTypesDemo.java)
+
 # Non-Primitive data types
 
-- **String**: `String myString = "some text";`
-Stores an object that represents a sequence of characters.
-- **class**: `MyClass AnotherClass = new MyClass();`
-Stores an object built from a predefined 'blueprint'. Refers to a memory location of the object itself.
+### String
+A java string is a sequence of characters that exists as an instance of the class 'java.lang'. Java strings are created and manipulated through the String class. Once created, a string is immutable (its value cannot be changed).
+
+- **Primitive strings**: `String myString = "some text";`
+These are string literals or string calls from a non-constructor context. Primitives are not objects and have no methods or properties. They are represented at the lowest level of language implementation.
+- **Object Strings**: `String myString = new String("some text");`
+These are strings created using the new operator. Object strings create two objects, whereas primitives create just one. Object strings create the string literal and the variable to refer to it.
+
+[Example](https://github.com/PabloPenia/java-playground/blob/main/datatypes/src/main/DataTypesDemo.java)
+
+### Array
+[Example](https://github.com/PabloPenia/java-playground/blob/main/datatypes/src/main/ArrayDemo.java)
+### class
+[Example](https://github.com/PabloPenia/java-playground/blob/main/datatypes/src/main/DataTypesDemo.java)
+
 
 ## Declaring Constants
 
@@ -25,3 +38,5 @@ Stores an object built from a predefined 'blueprint'. Refers to a memory locatio
   final String FIRST_NAME = "Juan";
   final char OPTION_YES = 'Y';
 ```
+
+[Project with all examples](https://github.com/PabloPenia/java-playground/tree/main/datatypes)
