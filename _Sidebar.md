@@ -1,8 +1,11 @@
 ## English
-| Data Types
+
+| Java Basics
 | ---
-| Content
+| [Data types](https://github.com/PabloPenia/java-playground/wiki/Data-Types)
+
 ## Spanish
-| Tipos de Datos
+
+| Básicos de Java
 | ---
-| Content
+| [Tipos de datos](https://github.com/PabloPenia/java-playground/wiki/Tipos-de-datos)
